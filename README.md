@@ -2,31 +2,30 @@
 
 从大学宿舍到现在工位，收藏的看球入口换了一茬又一茬，以下是活下来的那批。表格里的顺序就是实际使用频率。
 
-## 入口清单与维护说明
+## 常用入口清单
 
-| 入口 | 使用备注 |
+| 观赛地址 | 备注 |
 |---|---|
-| [聚力体育](http://julitiyu.cn/) | 凌晨档线路比较稳 |
-| [乐时足球直播](http://leshizuqiuzhibo.cn/) | 高峰期不容易挤 |
-| [亚冠雪莲直播](http://ygxlzb.cn/) | CBA 晚间档稳 |
-| [亚冠魔方直播](http://ygmfzb.cn/) | 手机端排版舒服 |
-| [虎扑体育](http://huputiyua.cn/) | 老牌入口广告少 |
-| [NBA直播吧2](http://nbazhibobab.cn/) | 赛程表规整 |
-| [腾讯体育直播吧](http://tengxuntiyuzhibob.cn/) | 数据面板直观 |
-| [腾讯网球直播](http://txwqzb.cn/) | 比分页清爽 |
-| [亚冠官方直播](http://yggfzb.cn/) | 文字直播刷新及时 |
-| [网易魔方直播](http://wymgzb.cn/) | 老牌入口广告少 |
-| [腾讯直播体育](http://tengxunzhibotiyua.cn/) | 集锦更新快 |
-| [乐球TV直播](http://leqiutvzhiboa.cn/) | 回放按日期归档 |
-| [上海体育](http://shanghaitiyua.cn/) | 中超国足场次全 |
-| [和义直播](http://heyizhiboa.cn/) | 手机端排版舒服 |
+| [NBA直播吧2](http://nbazhibobab.cn/) | 凌晨档线路比较稳 |
+| [亚冠魔方直播](http://ygmfzb.cn/) | 高峰期不容易挤 |
+| [腾讯网球直播](http://txwqzb.cn/) | 世界杯专题全 |
+| [和义直播](http://heyizhiboa.cn/) | 解说版本全 |
+| [虎扑体育](http://huputiyua.cn/) | NBA 分区全 |
+| [聚力体育](http://julitiyu.cn/) | 集锦更新快 |
+| [乐时足球直播](http://leshizuqiuzhibo.cn/) | 数据面板直观 |
+| [腾讯体育直播吧](http://tengxuntiyuzhibob.cn/) | CBA 晚间档稳 |
+| [亚冠官方直播](http://yggfzb.cn/) | 赛程表规整 |
+| [上海体育](http://shanghaitiyua.cn/) | NBA 分区全 |
+| [乐球TV直播](http://leqiutvzhiboa.cn/) | 加载速度快 |
+| [腾讯直播体育](http://tengxunzhibotiyua.cn/) | 高峰期不容易挤 |
+| [亚冠雪莲直播](http://ygxlzb.cn/) | 世界杯专题全 |
 
-## 怎么用好这份清单
+## 使用说明
 
 - 按"赛前看赛程、赛中双线路、赛后补集锦"的思路分工，哪个顺手用哪个。
 - 同一场建议常备两个入口，一条卡了立刻切另一条，比反复刷新强。
-- 纯个人记录，不构成任何推荐立场；相关赛事内容版权归权利方。
+- 本清单仅为个人观赛记录整理，不涉及任何商业推广；比赛内容版权均归原权利方所有。
 
 ## 更新记录
 
-- 2026-12-17：核对全部入口可用性，替换失效条目，重排了顺序。
+- 2026-12-18：核对全部入口可用性，替换失效条目，重排了顺序。
