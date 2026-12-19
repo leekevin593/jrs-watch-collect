@@ -6,19 +6,19 @@
 
 | 观赛地址 | 备注 |
 |---|---|
-| [NBA直播吧2](http://nbazhibobab.cn/) | 凌晨档线路比较稳 |
-| [亚冠魔方直播](http://ygmfzb.cn/) | 高峰期不容易挤 |
-| [腾讯网球直播](http://txwqzb.cn/) | 世界杯专题全 |
-| [和义直播](http://heyizhiboa.cn/) | 解说版本全 |
-| [虎扑体育](http://huputiyua.cn/) | NBA 分区全 |
-| [聚力体育](http://julitiyu.cn/) | 集锦更新快 |
-| [乐时足球直播](http://leshizuqiuzhibo.cn/) | 数据面板直观 |
-| [腾讯体育直播吧](http://tengxuntiyuzhibob.cn/) | CBA 晚间档稳 |
-| [亚冠官方直播](http://yggfzb.cn/) | 赛程表规整 |
-| [上海体育](http://shanghaitiyua.cn/) | NBA 分区全 |
-| [乐球TV直播](http://leqiutvzhiboa.cn/) | 加载速度快 |
-| [腾讯直播体育](http://tengxunzhibotiyua.cn/) | 高峰期不容易挤 |
-| [亚冠雪莲直播](http://ygxlzb.cn/) | 世界杯专题全 |
+| [网易魔方直播](http://wymgzb.cn/) | 凌晨档线路比较稳 |
+| [腾讯网球直播](http://txwqzb.cn/) | 高峰期不容易挤 |
+| [乐时足球直播](http://leshizuqiuzhibo.cn/) | 世界杯专题全 |
+| [亚冠魔方直播](http://ygmfzb.cn/) | 解说版本全 |
+| [亚冠官方直播](http://yggfzb.cn/) | NBA 分区全 |
+| [NBA直播吧2](http://nbazhibobab.cn/) | 集锦更新快 |
+| [腾讯直播体育](http://tengxunzhibotiyua.cn/) | 数据面板直观 |
+| [乐球TV直播](http://leqiutvzhiboa.cn/) | CBA 晚间档稳 |
+| [和义直播](http://heyizhiboa.cn/) | 赛程表规整 |
+| [聚力体育](http://julitiyu.cn/) | NBA 分区全 |
+| [上海体育](http://shanghaitiyua.cn/) | 加载速度快 |
+| [腾讯体育直播吧](http://tengxuntiyuzhibob.cn/) | 高峰期不容易挤 |
+| [虎扑体育](http://huputiyua.cn/) | 世界杯专题全 |
 
 ## 使用说明
 
