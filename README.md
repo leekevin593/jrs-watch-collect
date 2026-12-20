@@ -1,24 +1,28 @@
 # 看球多年的收藏入口合集
 
-从大学宿舍到现在工位，收藏的看球入口换了一茬又一茬，以下是活下来的那批。表格里的顺序就是实际使用频率。
+从大学宿舍到现在工位，收藏的看球入口换了一茬又一茬，以下是活下来的那批。每个入口都用真机验过一遍。
 
 ## 常用入口清单
 
-| 观赛地址 | 备注 |
+| 常用站 | 为什么留着 |
 |---|---|
-| [网易魔方直播](http://wymgzb.cn/) | 凌晨档线路比较稳 |
-| [腾讯网球直播](http://txwqzb.cn/) | 高峰期不容易挤 |
-| [乐时足球直播](http://leshizuqiuzhibo.cn/) | 世界杯专题全 |
-| [亚冠魔方直播](http://ygmfzb.cn/) | 解说版本全 |
-| [亚冠官方直播](http://yggfzb.cn/) | NBA 分区全 |
-| [NBA直播吧2](http://nbazhibobab.cn/) | 集锦更新快 |
-| [腾讯直播体育](http://tengxunzhibotiyua.cn/) | 数据面板直观 |
-| [乐球TV直播](http://leqiutvzhiboa.cn/) | CBA 晚间档稳 |
-| [和义直播](http://heyizhiboa.cn/) | 赛程表规整 |
-| [聚力体育](http://julitiyu.cn/) | NBA 分区全 |
-| [上海体育](http://shanghaitiyua.cn/) | 加载速度快 |
-| [腾讯体育直播吧](http://tengxuntiyuzhibob.cn/) | 高峰期不容易挤 |
-| [虎扑体育](http://huputiyua.cn/) | 世界杯专题全 |
+| [足球直播看](https://rdykwko.cn/) | 赛程表规整 |
+| [赛事篮球网](https://xlldzst.com.cn/) | 数据面板直观 |
+| [绿茵直播吧](https://psigquw.cn/) | 世界杯专题全 |
+| [硬木篮球直播](https://jzxhsyz.com.cn/) | 文字直播刷新及时 |
+| [今日篮球直播](https://vfwpxmk.com.cn/) | 老牌入口广告少 |
+| [球场直播站](https://vkbvcjm.cn/) | 集锦更新快 |
+| [NBA直播站](https://pbxkbsd.com.cn/) | 开球提醒好用 |
+| [今日篮球直播](https://ogeovgu.com.cn/) | 中超国足场次全 |
+| [赛事篮球网](https://pjtcsgc.com.cn/) | 赛程表规整 |
+| [硬木篮球直播](https://firvzdx.com.cn/) | 备用线路多 |
+| [今日足球直播](https://nbbywlz.cn/) | 比分页清爽 |
+| [赛事直播网](https://oqdudqu.cn/) | 高峰期不容易挤 |
+| [篮球直播巴士](https://mojhzjz.com.cn/) | NBA 分区全 |
+| [赛事直播网](https://huqbnow.cn/) | 手机端排版舒服 |
+| [足球直播看](https://brimagj.cn/) | 开球提醒好用 |
+| [篮球直播巴士](https://ceakret.com.cn/) | 加载速度快 |
+| [绿茵直播吧](https://rhnxsvz.cn/) | 回放按日期归档 |
 
 ## 使用说明
 
@@ -28,4 +32,4 @@
 
 ## 更新记录
 
-- 2026-12-18：核对全部入口可用性，替换失效条目，重排了顺序。
+- 2026-12-20：核对全部入口可用性，替换失效条目，重排了顺序。
